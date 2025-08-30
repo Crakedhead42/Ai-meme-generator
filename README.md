@@ -38,8 +38,8 @@ API keys required:
 
 1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git
-   cd ai_agent_tutorials/ai_meme_generator_browseruse
+   git clone https://github.com/Crakedhead42/Ai-meme-generator.git
+   
    ```
 2. **Install the dependencies**:
     ```bash
@@ -54,3 +54,4 @@ API keys required:
     streamlit run ai_meme_generator_agent.py
 
     ```
+
